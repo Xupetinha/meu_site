@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Meus Projetos</h1>
+    <button id="dark-btn">🌙</button>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="projetos.html">Projetos</a>
+</nav>
+
+<section class="conteudo">
+    <h2>Projetos</h2>
+
+    <div class="projeto" onclick="abrirModal(
+        'Calculadora Web Simples',
+        'Este projeto é uma calculadora web simples criada para treinar lógica de programação usando JavaScript. Ela permite operações básicas como soma, subtração, multiplicação e divisão. O foco foi trabalhar a manipulação do DOM, eventos de clique e estilização com CSS.'
+    )">
+        <h3>Calculadora Web Simples</h3>
+        <p>Clique para ver mais</p>
+    </div>
+
+    <div class="projeto" onclick="abrirModal(
+        'Lista de Tarefas (To-Do List)',
+        'A To-Do List é um app onde o usuário pode adicionar, remover e marcar tarefas. O JavaScript atualiza tudo em tempo real e o LocalStorage salva as tarefas mesmo depois de fechar o navegador. Foi um projeto para praticar funções e manipulação do DOM.'
+    )">
+        <h3>Lista de Tarefas (To-Do List)</h3>
+        <p>Clique para ver mais</p>
+    </div>
+
+</section>
+
+<div id="modal" class="modal">
+    <div class="modal-conteudo">
+        <span class="fechar" onclick="fecharModal()">&times;</span>
+        <h2 id="modal-titulo"></h2>
+        <p id="modal-texto"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
